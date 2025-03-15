@@ -1,1 +1,3 @@
-Welcome to the PowerShell wiki!
+# Basics
+* PowerShell commands are called CmdLets.
+
